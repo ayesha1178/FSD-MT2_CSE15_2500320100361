@@ -20,9 +20,7 @@ const productSchema = new mongoose.Schema({
         required: true,
         min: 0
     },
-    description: {
-        type: String
-    },
+    description: String,
     createdAt: {
         type: Date,
         default: Date.now
@@ -30,11 +28,3 @@ const productSchema = new mongoose.Schema({
 });
 
 module.exports = mongoose.model("Product", productSchema);
-{
-    "productName": "Laptop",
-    "category": "Electronics",
-    "price": 55000,
-    "stock": 10,
-    "description": "HP Laptop",
-    "createdAt": "2026-12-15"
-}
